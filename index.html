@@ -1,1 +1,133 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Jeremiah Ashley | Cybersecurity</title><style>*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#020804;color:#e8ffed;font-family:Consolas,monospace}body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.85),rgba(0,0,0,.43)),url('cyber-background.png') center center/cover no-repeat}header,main,footer{max-width:1050px;margin:auto;padding:24px}header{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap;border-bottom:1px solid #246b37}a,h2,.brand{color:#62ff83}nav a{margin-left:15px}section{padding:45px 0}h1{font-size:clamp(2.7rem,8vw,6rem);line-height:1.1;text-shadow:0 0 20px #0f5}p{max-width:650px;line-height:1.7}.hero{min-height:65vh;display:flex;flex-direction:column;justify-content:center}.panel{background:rgba(0,12,5,.83);border:1px solid #266d3b;border-radius:12px;padding:25px;margin:20px 0;backdrop-filter:blur(4px)}.button{display:inline-block;padding:12px 20px;border:1px solid #62ff83;text-decoration:none;background:#072b15;border-radius:6px;width:max-content}footer{border-top:1px solid #246b37} @media(max-width:600px){body:before{background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.85)),url('cyber-background.png') center/cover no-repeat}}</style></head><body><header><strong class="brand">&lt;//&gt; JA</strong><nav><a href="#about">About</a><a href="#interests">Focus</a><a href="#contact">Contact</a></nav></header><main><section class="hero"><p style="color:#62ff83">[ CYBERSECURITY // PORTFOLIO ]</p><h1>Jeremiah<br>Ashley_</h1><p>Exploring cybersecurity, digital defense, and secure technology.</p><a class="button" href="#about">Explore profile →</a></section><section id="about" class="panel"><h2>01 / About</h2><p>Welcome to my personal cybersecurity website, a place to share learning, interests, and future projects in information security.</p></section><section id="interests" class="panel"><h2>02 / Areas of Interest</h2><p>Coding • Cybersecurity • Network security • Continuous learning</p></section><section id="contact" class="panel"><h2>03 / Connect</h2><p>Contact information and project links coming soon.</p></section></main><footer>© <span id="year"></span> Jeremiah Ashley · Cybersecurity</footer><script>document.getElementById('year').textContent=new Date().getFullYear()</script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jeremiah Ashley | Cybersecurity</title>
+<meta name="description" content="Jeremiah Ashley — cybersecurity student at Southern New Hampshire University, based in Helper, Utah.">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#020804;color:#e8ffed;font-family:Consolas,"Courier New",monospace}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(0,0,0,.88),rgba(0,0,0,.45)),url('cyber-background.png') center center/cover no-repeat}
+header,main,footer{max-width:1050px;margin:auto;padding:24px}
+header{display:flex;justify-content:space-between;align-items:center;gap:15px;flex-wrap:wrap;border-bottom:1px solid #246b37;position:sticky;top:0;background:rgba(2,8,4,.9);backdrop-filter:blur(6px);z-index:10}
+a,h2,h3,.brand{color:#62ff83}
+nav a{margin-left:15px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+section{padding:45px 0}
+h1{font-size:clamp(2.7rem,8vw,6rem);line-height:1.1;margin:.2em 0;text-shadow:0 0 20px #0f5}
+h2{margin-top:0}
+h3{margin:0 0 6px}
+p{max-width:680px;line-height:1.7}
+.muted{color:#9fd6ab}
+.hero{min-height:65vh;display:flex;flex-direction:column;justify-content:center}
+.tag{color:#62ff83}
+.cursor{animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.panel{background:rgba(0,12,5,.85);border:1px solid #266d3b;border-radius:12px;padding:25px;margin:20px 0;backdrop-filter:blur(4px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{border:1px solid #1d5a2f;border-radius:10px;padding:16px;background:rgba(3,25,11,.7)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:0;list-style:none}
+.chips li{border:1px solid #2f8a4a;border-radius:999px;padding:6px 14px;background:#06200f}
+ul.list{line-height:1.8;padding-left:20px}
+.button{display:inline-block;padding:12px 20px;border:1px solid #62ff83;text-decoration:none;background:#072b15;border-radius:6px;width:max-content;margin:6px 10px 0 0}
+.button:hover{background:#0c4022}
+footer{border-top:1px solid #246b37;color:#9fd6ab}
+@media(max-width:600px){
+ body:before{background:linear-gradient(rgba(0,0,0,.75),rgba(0,0,0,.88)),url('cyber-background.png') center/cover no-repeat}
+ nav a{margin:0 12px 0 0}
+ header{position:static}
+}
+</style>
+</head>
+<body>
+<header>
+ <strong class="brand">&lt;//&gt; JA</strong>
+ <nav>
+  <a href="#about">About</a><a href="#education">Education</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+ </nav>
+</header>
+<main>
+ <section class="hero">
+  <p class="tag">[ CYBERSECURITY // PORTFOLIO ]</p>
+  <h1>Jeremiah<br>Ashley<span class="cursor">_</span></h1>
+  <p>Cybersecurity student at Southern New Hampshire University, based in Helper, Utah. Building the skills to protect people, networks, and data.</p>
+  <div>
+   <a class="button" href="#about">Explore profile →</a>
+   <a class="button" href="#contact">Get in touch</a>
+  </div>
+ </section>
+
+ <section id="about" class="panel">
+  <h2>01 / About</h2>
+  <p>I'm a motivated and dependable learner currently pursuing an Associate Degree in Cybersecurity at Southern New Hampshire University. My goal is to begin a career in information technology and cybersecurity.</p>
+  <p>Two years in a fast-paced restaurant taught me teamwork, clear communication, organization, and how to stay calm and reliable under pressure — habits I'm now bringing to security work. This site is where I'll share what I'm learning and the projects I build along the way.</p>
+ </section>
+
+ <section id="education" class="panel">
+  <h2>02 / Education</h2>
+  <div class="card">
+   <h3>Southern New Hampshire University (SNHU)</h3>
+   <p class="muted" style="margin:0">Associate Degree in Cybersecurity · In progress</p>
+  </div>
+ </section>
+
+ <section id="skills" class="panel">
+  <h2>03 / Skills &amp; Focus</h2>
+  <div class="grid">
+   <div class="card">
+    <h3>Areas of interest</h3>
+    <ul class="chips"><li>Cybersecurity</li><li>Network security</li><li>Coding</li><li>Continuous learning</li></ul>
+   </div>
+   <div class="card">
+    <h3>Technical</h3>
+    <ul class="chips"><li>Microsoft Office</li><li>Microsoft Word</li><li>HTML &amp; CSS</li><li>GitHub</li></ul>
+   </div>
+   <div class="card">
+    <h3>Professional strengths</h3>
+    <ul class="chips"><li>Dependability</li><li>Teamwork</li><li>Organization</li><li>Attention to detail</li><li>Communication</li><li>Willingness to learn</li></ul>
+   </div>
+  </div>
+ </section>
+
+ <section id="projects" class="panel">
+  <h2>04 / Projects</h2>
+  <div class="grid">
+   <div class="card">
+    <h3>Cybersecurity Portfolio Site</h3>
+    <p class="muted">This website — hand-built in HTML and CSS, version-controlled on GitHub, and deployed automatically with GitHub Actions and GitHub Pages.</p>
+    <a href="https://github.com/bearjeremiah9-netizen/CyberSecurity" target="_blank" rel="noopener">View source →</a>
+   </div>
+   <div class="card">
+    <h3>More coming soon</h3>
+    <p class="muted">Labs, write-ups, and coursework projects from my cybersecurity studies will be added here as I complete them.</p>
+   </div>
+  </div>
+ </section>
+
+ <section id="experience" class="panel">
+  <h2>05 / Experience</h2>
+  <div class="card">
+   <h3>Groggs Pinnacle Brewing Company</h3>
+   <p class="muted" style="margin:0 0 8px">Busboy · 2 years</p>
+   <ul class="list">
+    <li>Supported servers with daily restaurant operations in a fast-paced environment.</li>
+    <li>Kept dining areas clean, organized, and ready for guests.</li>
+    <li>Helped customers and contributed to a positive dining experience.</li>
+    <li>Showed dependability, communication, and time management as part of a team.</li>
+   </ul>
+  </div>
+ </section>
+
+ <section id="contact" class="panel">
+  <h2>06 / Connect</h2>
+  <p>I'm open to internships, entry-level IT and cybersecurity opportunities, and connecting with others in the field.</p>
+  <a class="button" href="mailto:bearjeremiah9@gmail.com">✉ bearjeremiah9@gmail.com</a>
+  <a class="button" href="https://github.com/bearjeremiah9-netizen" target="_blank" rel="noopener">GitHub →</a>
+ </section>
+</main>
+<footer>© <span id="year"></span> Jeremiah Ashley · Cybersecurity</footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear()</script>
+</body>
+</html>
